@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<!-- ==========================================================
+     TUGAS AKHIR SEMESTER 1 - Ekskul Web Development
+     Website "Film Qorin 2"  -  Halaman: Komentar
+     Dibuat oleh: Goldario - Kelas 7G
+     ========================================================== -->
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Komentar - Film Qorin 2</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== BAGIAN ATAS HALAMAN ===== -->
+  <header>
+    <h1>QORIN 2</h1>
+    <p>Film Horor Indonesia &mdash; Tayang 11 Desember 2025</p>
+  </header>
+
+  <!-- ===== MENU NAVIGASI ===== -->
+  <nav>
+    <a href="index.html">Beranda</a> |
+    <a href="cerita.html">Cerita</a> |
+    <a href="pemain.html">Pemain</a> |
+    <a href="pesan-moral.html">Pesan Moral</a> |
+    <a href="komentar.html" class="aktif">Komentar</a>
+  </nav>
+
+  <!-- ===== ISI UTAMA ===== -->
+  <main>
+    <section>
+      <h2>Tulis Komentarmu</h2>
+
+      <p>Sudah membaca website saya? Tulis pendapatmu ya!</p>
+
+      <form>
+
+        <p>
+          <label>Nama kamu</label><br>
+          <input type="text" placeholder="Tulis namamu">
+        </p>
+
+        <p>
+          <label>Kamu sebagai?</label><br>
+          <input type="radio" name="peran"> Siswa
+          <input type="radio" name="peran"> Orang Tua
+          <input type="radio" name="peran"> Guru
+        </p>
+
+        <p>
+          <label>Nilai untuk website ini</label><br>
+          <select>
+            <option>&#11088;&#11088;&#11088;&#11088;&#11088; Keren banget</option>
+            <option>&#11088;&#11088;&#11088;&#11088; Bagus</option>
+            <option>&#11088;&#11088;&#11088; Lumayan</option>
+          </select>
+        </p>
+
+        <p>
+          <label>Komentar</label><br>
+          <textarea rows="4" cols="35" placeholder="Tulis komentarmu di sini"></textarea>
+        </p>
+
+        <button>Kirim Komentar</button>
+
+      </form>
+
+      <!-- Catatan: tombol belum bisa mengirim,
+           nanti dipelajari di semester 2 (JavaScript). -->
+      <p><i>Catatan: tombol ini belum berfungsi. Nanti saya buat bekerja
+      setelah belajar JavaScript di semester 2.</i></p>
+
+      <p>Terima kasih sudah berkunjung! &#128578;</p>
+    </section>
+
+    <!-- tombol pindah halaman -->
+    <div class="pindah">
+      <span><a href="pesan-moral.html">&larr; Pesan Moral</a></span>
+      <span></span>
+    </div>
+
+  </main>
+
+  <!-- ===== BAGIAN BAWAH HALAMAN ===== -->
+  <footer>
+    <p>
+      Dibuat oleh <b>Goldario</b> &mdash; Kelas 7G<br>
+      Ekstrakurikuler Web Development &mdash; SMPK 4 PENABUR Jakarta
+    </p>
+  </footer>
+
+</body>
+</html>
